@@ -7,5 +7,4 @@ Gherkin is the format for cucumber specifications. It is a domain-specific langu
 - [https://www.guru99.com/gherkin-test-cucumber.html](https://www.guru99.com/gherkin-test-cucumber.html)
 
 ### Process in Marvel
-
-![Process](https://www.processon.com/diagraming/5daa8c5ae4b0335f1d3b3cab)
+https://www.processon.com/diagraming/5daa8c5ae4b0335f1d3b3cab
