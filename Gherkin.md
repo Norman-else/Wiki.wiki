@@ -1,4 +1,4 @@
-## Gherkin [https://cucumber.io/docs/gherkin/reference/](https://cucumber.io/docs/gherkin/reference/)
+## [Gherkin](https://cucumber.io/docs/gherkin/)
 
 ```
 Feature: Some terse yet descriptive text of what is desired
