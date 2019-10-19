@@ -20,7 +20,7 @@ Feature: Some terse yet descriptive text of what is desired
 ```
 
 ### Intro
-Gherkin is the format for cucumber specifications. It is a domain-specific language which helps you to **describe business behavior** without the need to go into detail of implementation. This text acts as documentation and skeleton of your automated tests.
+Gherkin is the format for cucumber specifications. It is a domain-specific language which helps you to **describe business behavior** without the need to go into detail of implementation. This text acts as documentation and skeleton of your tests.
 
 - [https://docs.behat.org/en/v2.5/guides/1.gherkin.html](https://docs.behat.org/en/v2.5/guides/1.gherkin.html)
 - [https://www.guru99.com/gherkin-test-cucumber.html](https://www.guru99.com/gherkin-test-cucumber.html)
