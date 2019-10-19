@@ -8,3 +8,6 @@ Gherkin is the format for cucumber specifications. It is a domain-specific langu
 
 ### Process in Marvel
 https://www.processon.com/diagraming/5daa8c5ae4b0335f1d3b3cab
+
+### Example
+- [https://nexttrucking.atlassian.net/browse/APD-1969](https://nexttrucking.atlassian.net/browse/APD-1969)
